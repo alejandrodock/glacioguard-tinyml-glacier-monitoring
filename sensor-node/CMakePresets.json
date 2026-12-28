@@ -1,0 +1,39 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": "default",
+            "hidden": true,
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/${presetName}",
+            "toolchainFile": "${sourceDir}/cmake/gcc-arm-none-eabi.cmake",
+            "cacheVariables": {}
+        },
+        {
+            "name": "Debug",
+            "displayName": "Debug (banco: SWD en Stop 2, serial activo, 30 s entre tomas)",
+            "inherits": "default",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "GG_DEBUG": "ON",
+                "GG_SERIAL_LOG": "ON",
+                "GG_SAMPLE_PERIOD_S": "30"
+            }
+        },
+        {
+            "name": "Release",
+            "displayName": "Release (campo: Stop 2 real, serial enlace, 4 tomas/24 h = 6 h)",
+            "inherits": "default",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "GG_DEBUG": "OFF",
+                "GG_SERIAL_LOG": "ON",
+                "GG_SAMPLE_PERIOD_S": "21600"
+            }
+        }
+    ],
+    "buildPresets": [
+        { "name": "Debug",   "configurePreset": "Debug" },
+        { "name": "Release", "configurePreset": "Release" }
+    ]
+}

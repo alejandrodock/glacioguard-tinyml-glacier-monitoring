@@ -1,0 +1,32 @@
+# Toolchain CMake para arm-none-eabi-gcc (GNU Tools for STM32 / Arm GNU Toolchain)
+set(CMAKE_SYSTEM_NAME      Generic)
+set(CMAKE_SYSTEM_PROCESSOR arm)
+
+set(TOOLCHAIN_PREFIX arm-none-eabi-)
+if(DEFINED ENV{GG_TOOLCHAIN_BIN})
+    file(TO_CMAKE_PATH "$ENV{GG_TOOLCHAIN_BIN}" _gg_bin)
+    set(TOOLCHAIN_BIN "${_gg_bin}/")
+else()
+    set(TOOLCHAIN_BIN "")   # se busca en PATH
+endif()
+if(CMAKE_HOST_WIN32)
+    set(EXE ".exe")
+else()
+    set(EXE "")
+endif()
+
+set(CMAKE_C_COMPILER   ${TOOLCHAIN_BIN}${TOOLCHAIN_PREFIX}gcc${EXE})
+set(CMAKE_ASM_COMPILER ${TOOLCHAIN_BIN}${TOOLCHAIN_PREFIX}gcc${EXE})
+set(CMAKE_CXX_COMPILER ${TOOLCHAIN_BIN}${TOOLCHAIN_PREFIX}g++${EXE})
+set(CMAKE_OBJCOPY      ${TOOLCHAIN_BIN}${TOOLCHAIN_PREFIX}objcopy${EXE})
+set(CMAKE_SIZE         ${TOOLCHAIN_BIN}${TOOLCHAIN_PREFIX}size${EXE})
+
+set(CMAKE_EXECUTABLE_SUFFIX_C   ".elf")
+set(CMAKE_EXECUTABLE_SUFFIX_ASM ".elf")
+set(CMAKE_TRY_COMPILE_TARGET_TYPE STATIC_LIBRARY)
+
+set(MCU_FLAGS "-mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard")
+set(CMAKE_C_FLAGS_INIT   "${MCU_FLAGS} -fdata-sections -ffunction-sections -Wall -Wextra")
+set(CMAKE_ASM_FLAGS_INIT "${MCU_FLAGS} -x assembler-with-cpp")
+set(CMAKE_C_FLAGS_DEBUG   "-Og -g3")
+set(CMAKE_C_FLAGS_RELEASE "-Os -g")

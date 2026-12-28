@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "GG: Debug ST-LINK (NUCLEO-G431KB)",
+      "type": "stlinkgdbtarget",
+      "request": "launch",
+      "origin": "snippet",
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "GG: Build (Debug)",
+      "deviceName": "STM32G431KBUx",
+      "runEntry": "main",
+      "deviceStopWDGOnHalt": true,
+      "imagesAndSymbols": [
+        {
+          "imageFileName": "${workspaceFolder}/build/Debug/glacioguard_gateway.elf",
+          "symbolFileName": "${workspaceFolder}/build/Debug/glacioguard_gateway.elf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "scope": "Comprobación parcial; ver AUDITORIA_PCB_REV_I.md para revisión manual y límites",
+  "checked": 77,
+  "passed": 71,
+  "failed": 6,
+  "checks": [
+    {
+      "name": "pin_LORA_NSS",
+      "passed": true,
+      "detail": [
+        "GPIOB",
+        "GPIO_PIN_0"
+      ]
+    },
+    {
+      "name": "pin_LORA_RST",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_12"
+      ]
+    },
+    {
+      "name": "pin_LORA_DIO0",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_8"
+      ]
+    },
+    {
+      "name": "pin_LORA_DIO1",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_9"
+      ]
+    },
+    {
+      "name": "pin_SOLAR_OFF",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_10"
+      ]
+    },
+    {
+      "name": "pin_VDD_SENS",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_3"
+      ]
+    },
+    {
+      "name": "pin_OW",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_4"
+      ]
+    },
+    {
+      "name": "pin_NTC_SENSE",
+      "passed": true,
+      "detail": [
+        "GPIOB",
+        "GPIO_PIN_1"
+      ]
+    },
+    {
+      "name": "pin_VBAT_SENSE",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_1"
+      ]
+    },
+    {
+      "name": "pin_VSOL_SENSE",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_0"
+      ]
+    },
+    {
+      "name": "pin_DBG_TX",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_2"
+      ]
+    },
+    {
+      "name": "pin_DBG_RX",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_15"
+      ]
+    },
+    {
+      "name": "pin_LED_LD3",
+      "passed": true,
+      "detail": [
+        "GPIOB",
+        "GPIO_PIN_3"
+      ]
+    },
+    {
+      "name": "LORA_SPI_INSTANCE",
+      "passed": true,
+      "detail": "SPI1"
+    },
+    {
+      "name": "LORA_SPI_AF",
+      "passed": true,
+      "detail": "GPIO_AF5_SPI1"
+    },
+    {
+      "name": "LORA_SPI_PORT",
+      "passed": true,
+      "detail": "GPIOA"
+    },
+    {
+      "name": "LORA_SCK_PIN",
+      "passed": true,
+      "detail": "GPIO_PIN_5"
+    },
+    {
+      "name": "LORA_MISO_PIN",
+      "passed": true,
+      "detail": "GPIO_PIN_6"
+    },
+    {
+      "name": "LORA_MOSI_PIN",
+      "passed": true,
+      "detail": "GPIO_PIN_7"
+    },
+    {
+      "name": "LORA_DIO_IRQn",
+      "passed": true,
+      "detail": "EXTI9_5_IRQn     "
+    },
+    {
+      "name": "NTC_SENSE_ADC_CH",
+      "passed": true,
+      "detail": "ADC_CHANNEL_16"
+    },
+    {
+      "name": "VBAT_SENSE_ADC_CH",
+      "passed": true,
+      "detail": "ADC_CHANNEL_6"
+    },
+    {
+      "name": "VSOL_SENSE_ADC_CH",
+      "passed": true,
+      "detail": "ADC_CHANNEL_5"
+    },
+    {
+      "name": "DBG_UART_INSTANCE",
+      "passed": true,
+      "detail": "USART2"
+    },
+    {
+      "name": "DBG_TX_AF",
+      "passed": true,
+      "detail": "GPIO_AF7_USART2"
+    },
+    {
+      "name": "DBG_RX_AF",
+      "passed": true,
+      "detail": "GPIO_AF3_USART2"
+    },
+    {
+      "name": "GPIOA_FORCE_ANALOG_PINS",
+      "passed": true,
+      "detail": [
+        11
+      ]
+    },
+    {
+      "name": "GPIOB_FORCE_ANALOG_PINS",
+      "passed": true,
+      "detail": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "GPIOA_RESERVED_PINS",
+      "passed": true,
+      "detail": [
+        13,
+        14
+      ]
+    },
+    {
+      "name": "ADC_VBAT_R_TOP_OHM",
+      "passed": true,
+      "detail": 10000000.0
+    },
+    {
+      "name": "ADC_VBAT_R_BOT_OHM",
+      "passed": true,
+      "detail": 10000000.0
+    },
+    {
+      "name": "ADC_VSOL_R_TOP_OHM",
+      "passed": true,
+      "detail": 1000000.0
+    },
+    {
+      "name": "ADC_VSOL_R_BOT_OHM",
+      "passed": true,
+      "detail": 470000.0
+    },
+    {
+      "name": "NTC_R_FIXED_OHM",
+      "passed": true,
+      "detail": 10000.0
+    },
+    {
+      "name": "NTC_ON_LOW_SIDE",
+      "passed": true,
+      "detail": 1.0
+    },
+    {
+      "name": "sampling_VBAT_640_5",
+      "passed": true,
+      "detail": "ADC_SAMPLETIME_640CYCLES_5"
+    },
+    {
+      "name": "sampling_VSOL_640_5",
+      "passed": true,
+      "detail": "ADC_SAMPLETIME_640CYCLES_5"
+    },
+    {
+      "name": "sampling_NTC_640_5",
+      "passed": false,
+      "detail": "ADC_SAMPLETIME_247CYCLES_5"
+    },
+    {
+      "name": "sampling_VREFINT_640_5",
+      "passed": false,
+      "detail": [
+        "ADC_SAMPLETIME_247CYCLES_5",
+        "ADC_SAMPLETIME_247CYCLES_5"
+      ]
+    },
+    {
+      "name": "RF_minimum_915MHz",
+      "passed": false,
+      "detail": 902000000.0
+    },
+    {
+      "name": "RF_default_915MHz",
+      "passed": true,
+      "detail": 915000000.0
+    },
+    {
+      "name": "frame_v2",
+      "passed": true,
+      "detail": {
+        "version": 2,
+        "flags": [],
+        "node_id": "0x0001",
+        "seq": 7,
+        "temp_c": -12.5,
+        "temp_denoised_c": -12.43,
+        "rmse_c": 0.21,
+        "vdda_v": 3.301,
+        "vbat_v": 3.987,
+        "vsolar_v": 5.12,
+        "tbat_c": -3.5,
+        "tbat_source": "NTC",
+        "solar_off": true,
+        "survival_mode": false,
+        "adc_error": false
+      }
+    },
+    {
+      "name": "frame_latent",
+      "passed": true,
+      "detail": "36 bytes"
+    },
+    {
+      "name": "frame_reject_short",
+      "passed": true,
+      "detail": 19
+    },
+    {
+      "name": "frame_reject_wrong_version",
+      "passed": true,
+      "detail": 20
+    },
+    {
+      "name": "frame_reject_missing_latent",
+      "passed": true,
+      "detail": 20
+    },
+    {
+      "name": "frame_sentinels",
+      "passed": true,
+      "detail": {
+        "version": 2,
+        "flags": [
+          "SENSOR_ERR"
+        ],
+        "node_id": "0x0001",
+        "seq": 8,
+        "temp_c": null,
+        "temp_denoised_c": null,
+        "rmse_c": null,
+        "vdda_v": 0.0,
+        "vbat_v": 0.0,
+        "vsolar_v": 0.0,
+        "tbat_c": null,
+        "tbat_source": "NINGUNA",
+        "solar_off": false,
+        "survival_mode": false,
+        "adc_error": true
+      }
+    },
+    {
+      "name": "frame_reject_trailing_bytes",
+      "passed": false,
+      "detail": "21 bytes sin flag LATENT"
+    },
+    {
+      "name": "model_l0_w",
+      "passed": true,
+      "detail": "24 valores"
+    },
+    {
+      "name": "model_l0_b",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_l0_mult",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_l0_shift",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_l1_w",
+      "passed": true,
+      "detail": "48 valores"
+    },
+    {
+      "name": "model_l1_b",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_l1_mult",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_l1_shift",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_l2_w",
+      "passed": true,
+      "detail": "48 valores"
+    },
+    {
+      "name": "model_l2_b",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_l2_mult",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_l2_shift",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_l3_w",
+      "passed": true,
+      "detail": "24 valores"
+    },
+    {
+      "name": "model_l3_b",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "model_l3_mult",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "model_l3_shift",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "AE_NORM_MEAN_C",
+      "passed": true,
+      "detail": -6.1536827
+    },
+    {
+      "name": "AE_NORM_STD_C",
+      "passed": true,
+      "detail": 4.7655797
+    },
+    {
+      "name": "AE_IO_SCALE",
+      "passed": true,
+      "detail": 0.032817195
+    },
+    {
+      "name": "AE_ANOMALY_RMSE_C",
+      "passed": true,
+      "detail": 0.31400536
+    },
+    {
+      "name": "numpy_test_vector_x_q",
+      "passed": true,
+      "detail": "Simulación Python; no ejecución del motor C"
+    },
+    {
+      "name": "numpy_test_vector_y_q",
+      "passed": true,
+      "detail": "Simulación Python; no ejecución del motor C"
+    },
+    {
+      "name": "numpy_test_vector_latent_q",
+      "passed": true,
+      "detail": "Simulación Python; no ejecución del motor C"
+    },
+    {
+      "name": "numpy_validation_threshold",
+      "passed": true,
+      "detail": 0.3140053574371156
+    },
+    {
+      "name": "compile_RF_902000000",
+      "passed": false,
+      "detail": {
+        "accepted": true,
+        "expected_accepted": false,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "compile_RF_915000000",
+      "passed": true,
+      "detail": {
+        "accepted": true,
+        "expected_accepted": true,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "compile_RF_928000000",
+      "passed": true,
+      "detail": {
+        "accepted": true,
+        "expected_accepted": true,
+        "stderr": ""
+      }
+    },
+    {
+      "name": "compile_RF_930000000",
+      "passed": true,
+      "detail": {
+        "accepted": false,
+        "expected_accepted": false,
+        "stderr": "In file included from <stdin>:1:\nE:\\Desktop\\node-glacioguard\\GlacioGuard_SensorNode\\Core\\Inc/lora_sx1276.h:79:1: error: static assertion failed: \"LORA_FREQUENCY_HZ fuera de la banda ISM 902-928 MHz\"\n   79 | _Static_assert((LORA_FREQUENCY_HZ >= LORA_FREQ_MIN_HZ) && (LORA_FREQUENCY_HZ <= LORA_FREQ_MAX_HZ),\n      | ^~~~~~~~~~~~~~\n"
+      }
+    },
+    {
+      "name": "placeholder_compiles",
+      "passed": false,
+      "detail": "In file included from <stdin>:1:\nC:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\gg_rev_i_oz8t_6ca/placeholder.h:25:37: error: invalid suffix \"f\" on integer constant\n   25 | #define AE_NORM_MEAN_C            (-8f)\n      |                                     ^~\n<stdin>:2:14: note: in expansion of macro 'AE_NORM_MEAN_C'\nC:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\gg_rev_i_oz8t_6ca/placeholder.h:26:36: error: invalid suffix \"f\" on integer constant\n   26 | #define AE_NORM_STD_C             (6f)\n      |                                    ^~\n<stdin>:3:13: note: in expansion of macro 'AE_NORM_STD_C'\n"
+    }
+  ],
+  "diagnostics": {
+    "divider_factors": {
+      "vbat": 2.0,
+      "vsol": 3.127659574468085
+    },
+    "ntc_beta_vs_current_formula": [
+      {
+        "beta_temperature_c": -40,
+        "resistance_ohm": 401859.72462500236,
+        "current_formula_c": -42.66312245949953,
+        "error_c": -2.663122459499533
+      },
+      {
+        "beta_temperature_c": -20,
+        "resistance_ohm": 105384.69020603797,
+        "current_formula_c": -21.42056450618088,
+        "error_c": -1.420564506180881
+      },
+      {
+        "beta_temperature_c": 0,
+        "resistance_ohm": 33620.60372143574,
+        "current_formula_c": -0.5725700313639095,
+        "error_c": -0.5725700313639095
+      },
+      {
+        "beta_temperature_c": 25,
+        "resistance_ohm": 10000.0,
+        "current_formula_c": 24.999668176696332,
+        "error_c": -0.0003318233036679885
+      },
+      {
+        "beta_temperature_c": 45,
+        "resistance_ohm": 4348.136850059472,
+        "current_formula_c": 45.11059553861014,
+        "error_c": 0.11059553861014138
+      }
+    ],
+    "model_validation": {
+      "windows": 3499,
+      "median_rmse_c": 0.20316041095908663,
+      "percentile": 99.5,
+      "threshold_c": 0.3140053574371156
+    }
+  },
+  "source_sha256": {
+    "cmake/gcc-arm-none-eabi.cmake": "0d008dd35e011bccb947c51da53788d3bfaaed4e2380ef2776f59e3f73ad2e07",
+    "CMakeLists.txt": "424cdcb40573a297c54e91ae94f45543d72b3406b5f611db669a737690a3db96",
+    "CMakePresets.json": "13f5c270fc24de9ca388e1e19d978dc8a8b5080eebcda17237b7b7dff70e5fbf",
+    "Core/Inc/adc_monitor.h": "7c75554ab5138e53763083ad2a21a2d872cedb1a4fb86215e9ea26ed256afc44",
+    "Core/Inc/autoencoder_model.h": "a2012dfb9d657603ac6c948fadc3e58ddb3d8a0516b20eebdab66fa01ba9955e",
+    "Core/Inc/ds18b20.h": "7d04c67a03b0d9b69dd020aa328135f37d592d137a95a3d1b22ba9f7f9f09b5f",
+    "Core/Inc/lora_sx1276.h": "eaa0ad7ccfadb6ec71a92a9b502ca1365db32d4cf8c61645c15448433137f657",
+    "Core/Inc/main.h": "68cd79ed137768a328954f9cb52e4995273fa8e4d0956413047cd956ca0da108",
+    "Core/Inc/pinout_config.h": "0443a1e8280c172157064e35f8a183244a23bae9741c8e48979c7e4dcf6368dd",
+    "Core/Inc/power_manager.h": "8f8a2c9ab826a3ef202bb66dacf76c74244ee3170fa80930125632ab132bd80b",
+    "Core/Inc/stm32l4xx_hal_conf.h": "0d63d26d4ac72210f94b3b2833f4073066332d6cc93e0fe790e3dd37e43e5887",
+    "Core/Inc/system_clock.h": "a723cdcc96e1b5055a0ee8bebcb20b837cd7d7457e5f1ab3238a14777465b40d",
+    "Core/Inc/tinyml_autoencoder.h": "4c1276af1e2b776b299e180e1940495189de7439212f02ce73d9b424118231bd",
+    "Core/Src/adc_monitor.c": "5cec3d673805d29ee32dd6e2bf3e23fbd0897d9f8fccd1f98ba25ce6668adf5d",
+    "Core/Src/ds18b20.c": "f689ea3ba556055c39223ebe2365c09d3b5e6ca237245c8970dc1efbda348e2e",
+    "Core/Src/lora_sx1276.c": "e1757f8e39a2a0867d9f15d40d9d7f127ebda4413c29b112ba33bebbfe01268c",
+    "Core/Src/main.c": "a6d7fd21a4e18399b6495ab9b326fef2dd9a84a097bd7a7ceab4fe2524119dc0",
+    "Core/Src/power_manager.c": "2f1b6f92ce8646fe255fd220d28f2e745a1fc56012cc289a0f65bec87fbddb9a",
+    "Core/Src/stm32l4xx_it.c": "270a55e9f7a1c28a2443e673a07e68dbb7472bde9ac7e7316af4a115d19c9444",
+    "Core/Src/syscalls.c": "ef632efa44cce026558a428a0fcb8462b94800e822f2f960d231216f5f0d022b",
+    "Core/Src/system_clock.c": "5a41bf9d460c02aeca9d8cae5a92a8bd75edccd0bc9f409ebf9deac21557b310",
+    "Core/Src/system_stm32l4xx.c": "0fbabaf372f47a82cbf3f807085e31553af144ca2f0be13053bb4809d06df091",
+    "Core/Src/tinyml_autoencoder.c": "e4db84189e3cc518500dcc4a58a1984b9b42156c3b0375639ad027dccee11ded",
+    "Core/Startup/startup_stm32l432xx.s": "0c0c96d51bea99abbdde09073218236f244c040b3d40e831fe89a59af75cf409",
+    "ml_pipeline/quantize_tflite.py": "dcf23dcaee74c1e15c37f65c254afd43cb2232aab9508d5d6b197a9ffda5c210",
+    "ml_pipeline/tflite_to_c_array.py": "9e6bcb01e4ce47327598a9ea1b46f2ada16e0e01d7e1b6d1571bebc4468e7038",
+    "ml_pipeline/train_autoencoder.py": "de297827fbf2a107be43c6ce2151b862957fbbaa7104a6e735d4c27198f16db1",
+    "scripts/build.ps1": "e810f3ead2fab21451ba6992c7ccc024f15899b5d91b874598928c0cc511456a",
+    "scripts/flash.ps1": "753fb6384d11774ce7b38bb90706d10e9991b91dc44cbf8dcc8cb99078c5b4c1",
+    "scripts/ml_pipeline.ps1": "1d025bda74a1a749706870782e0b672d5fc8c3823355026b579f5df57e1785f5",
+    "scripts/stm32_env.ps1": "2bc62ecd0c94a19ef531b72a5f00e00e7d574635e989af59c1ca14de40f9a89a",
+    "STM32L432KCUX_FLASH.ld": "93f74649cb35dee6474da7b6856108a3e2a17a006a6d1d07a190334934c5c3a6",
+    "tools/audit_rev_i.py": "e4f68273715f4f8fbaba8d8e29b31de86aa215a79740c082085d78e557affdd5",
+    "tools/gateway_decoder.py": "4689d5e1d832797eefc427b7f39ba3c5e06e78e523c62a96abb828821a77d2f5"
+  }
+}

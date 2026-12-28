@@ -1,0 +1,66 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "env": {
+      "GG_BUNDLES": "${env:LOCALAPPDATA}/stm32cube/bundles"
+    }
+  },
+  "tasks": [
+    {
+      "label": "GG: Build (Debug)",
+      "type": "shell",
+      "command": "& \"$env:GG_BUNDLES/cmake/4.4.0+st.1/bin/cmake.exe\" --preset Debug; if ($?) { & \"$env:GG_BUNDLES/cmake/4.4.0+st.1/bin/cmake.exe\" --build --preset Debug }",
+      "options": { "shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] } },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "GG: Build (Release)",
+      "type": "shell",
+      "command": "& \"$env:GG_BUNDLES/cmake/4.4.0+st.1/bin/cmake.exe\" --preset Release; if ($?) { & \"$env:GG_BUNDLES/cmake/4.4.0+st.1/bin/cmake.exe\" --build --preset Release }",
+      "options": { "shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] } },
+      "group": "build",
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "GG: Clean",
+      "type": "shell",
+      "command": "Remove-Item -Recurse -Force build -ErrorAction SilentlyContinue",
+      "options": { "shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] } },
+      "problemMatcher": []
+    },
+    {
+      "label": "GG: Flash (Debug) via ST-LINK",
+      "type": "shell",
+      "dependsOn": "GG: Build (Debug)",
+      "command": "& \"$env:GG_BUNDLES/programmer/2.23.0/bin/STM32_Programmer_CLI.exe\" -c port=SWD mode=UR -w build/Debug/glacioguard_gateway.elf -v -rst",
+      "options": { "shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] } },
+      "problemMatcher": []
+    },
+    {
+      "label": "GG: Flash (Release) via ST-LINK",
+      "type": "shell",
+      "dependsOn": "GG: Build (Release)",
+      "command": "& \"$env:GG_BUNDLES/programmer/2.23.0/bin/STM32_Programmer_CLI.exe\" -c port=SWD mode=UR -w build/Release/glacioguard_gateway.elf -v -rst",
+      "options": { "shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] } },
+      "problemMatcher": []
+    },
+    {
+      "label": "GG: Monitor serie (decoder.py)",
+      "type": "shell",
+      "command": "python tools_python/decoder.py --serial ${input:comPort} --sync-time --save-log logs/run.txt --npz logs/run.npz",
+      "options": { "shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] } },
+      "problemMatcher": []
+    },
+    {
+      "label": "GG: Python selftest",
+      "type": "shell",
+      "command": "python tools_python/decoder.py --selftest",
+      "options": { "shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] } },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    { "id": "comPort", "type": "promptString", "description": "Puerto COM del ST-LINK VCP", "default": "COM5" }
+  ]
+}

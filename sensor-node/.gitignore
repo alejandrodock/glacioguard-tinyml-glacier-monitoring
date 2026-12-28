@@ -1,0 +1,6 @@
+build/
+ml_pipeline/.venv/
+ml_pipeline/artifacts/
+ml_pipeline/dataset/synthetic_*.csv
+__pycache__/
+*.pyc

@@ -1,0 +1,4 @@
+numpy>=1.24
+pyserial>=3.5        # captura en vivo (decoder.py --serial)
+torch>=2.1           # opcional: autoencoder MLP (sin torch se usa PCA)
+# tflite-runtime     # opcional: evaluar modelos .tflite

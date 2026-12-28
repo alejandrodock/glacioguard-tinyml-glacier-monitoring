@@ -1,0 +1,28 @@
+# Build outputs
+build/
+**/build/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.su
+
+# Vendor STM32Cube HAL / CMSIS (fetched separately)
+Drivers/
+**/Drivers/
+Middlewares/
+**/Middlewares/
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,893 @@
+{
+  "scope": "Auditoría automatizada PCB rev K + 4 modelos La Paz",
+  "checked": 142,
+  "passed": 142,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "pin_LORA_NSS",
+      "passed": true,
+      "detail": [
+        "GPIOB",
+        "GPIO_PIN_0"
+      ]
+    },
+    {
+      "name": "pin_LORA_RST",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_12"
+      ]
+    },
+    {
+      "name": "pin_LORA_DIO0",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_8"
+      ]
+    },
+    {
+      "name": "pin_LORA_DIO1",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_9"
+      ]
+    },
+    {
+      "name": "pin_SOLAR_OFF",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_10"
+      ]
+    },
+    {
+      "name": "pin_VDD_SENS",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_3"
+      ]
+    },
+    {
+      "name": "pin_OW",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_4"
+      ]
+    },
+    {
+      "name": "pin_NTC_SENSE",
+      "passed": true,
+      "detail": [
+        "GPIOB",
+        "GPIO_PIN_1"
+      ]
+    },
+    {
+      "name": "pin_VBAT_SENSE",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_1"
+      ]
+    },
+    {
+      "name": "pin_VSOL_SENSE",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_0"
+      ]
+    },
+    {
+      "name": "pin_DBG_TX",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_2"
+      ]
+    },
+    {
+      "name": "pin_DBG_RX",
+      "passed": true,
+      "detail": [
+        "GPIOA",
+        "GPIO_PIN_15"
+      ]
+    },
+    {
+      "name": "pin_LED_LD3",
+      "passed": true,
+      "detail": [
+        "GPIOB",
+        "GPIO_PIN_3"
+      ]
+    },
+    {
+      "name": "LORA_SPI_INSTANCE",
+      "passed": true,
+      "detail": "SPI1"
+    },
+    {
+      "name": "LORA_SPI_AF",
+      "passed": true,
+      "detail": "GPIO_AF5_SPI1"
+    },
+    {
+      "name": "LORA_SPI_PORT",
+      "passed": true,
+      "detail": "GPIOA"
+    },
+    {
+      "name": "LORA_SCK_PIN",
+      "passed": true,
+      "detail": "GPIO_PIN_5"
+    },
+    {
+      "name": "LORA_MISO_PIN",
+      "passed": true,
+      "detail": "GPIO_PIN_6"
+    },
+    {
+      "name": "LORA_MOSI_PIN",
+      "passed": true,
+      "detail": "GPIO_PIN_7"
+    },
+    {
+      "name": "LORA_DIO_IRQn",
+      "passed": true,
+      "detail": "EXTI9_5_IRQn     "
+    },
+    {
+      "name": "NTC_SENSE_ADC_CH",
+      "passed": true,
+      "detail": "ADC_CHANNEL_16"
+    },
+    {
+      "name": "VBAT_SENSE_ADC_CH",
+      "passed": true,
+      "detail": "ADC_CHANNEL_6"
+    },
+    {
+      "name": "VSOL_SENSE_ADC_CH",
+      "passed": true,
+      "detail": "ADC_CHANNEL_5"
+    },
+    {
+      "name": "DBG_UART_INSTANCE",
+      "passed": true,
+      "detail": "USART2"
+    },
+    {
+      "name": "DBG_TX_AF",
+      "passed": true,
+      "detail": "GPIO_AF7_USART2"
+    },
+    {
+      "name": "DBG_RX_AF",
+      "passed": true,
+      "detail": "GPIO_AF3_USART2"
+    },
+    {
+      "name": "GPIOA_FORCE_ANALOG_PINS",
+      "passed": true,
+      "detail": [
+        11
+      ]
+    },
+    {
+      "name": "GPIOB_FORCE_ANALOG_PINS",
+      "passed": true,
+      "detail": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "GPIOA_RESERVED_PINS",
+      "passed": true,
+      "detail": [
+        13,
+        14
+      ]
+    },
+    {
+      "name": "ADC_VBAT_R_TOP_OHM",
+      "passed": true,
+      "detail": 10000000.0
+    },
+    {
+      "name": "ADC_VBAT_R_BOT_OHM",
+      "passed": true,
+      "detail": 10000000.0
+    },
+    {
+      "name": "ADC_VSOL_R_TOP_OHM",
+      "passed": true,
+      "detail": 1000000.0
+    },
+    {
+      "name": "ADC_VSOL_R_BOT_OHM",
+      "passed": true,
+      "detail": 470000.0
+    },
+    {
+      "name": "NTC_R_FIXED_OHM",
+      "passed": true,
+      "detail": 10000.0
+    },
+    {
+      "name": "NTC_ON_LOW_SIDE",
+      "passed": true,
+      "detail": 1.0
+    },
+    {
+      "name": "NTC_BETA_K",
+      "passed": true,
+      "detail": 3950.0
+    },
+    {
+      "name": "sampling_VBAT_640_5",
+      "passed": true,
+      "detail": "ADC_SAMPLETIME_640CYCLES_5"
+    },
+    {
+      "name": "sampling_VSOL_640_5",
+      "passed": true,
+      "detail": "ADC_SAMPLETIME_640CYCLES_5"
+    },
+    {
+      "name": "sampling_NTC_640_5",
+      "passed": true,
+      "detail": "ADC_SAMPLETIME_640CYCLES_5"
+    },
+    {
+      "name": "sampling_VREFINT_640_5",
+      "passed": true,
+      "detail": [
+        "ADC_SAMPLETIME_640CYCLES_5",
+        "ADC_SAMPLETIME_640CYCLES_5"
+      ]
+    },
+    {
+      "name": "vbat_discard_first",
+      "passed": true,
+      "detail": "descarte 1.ª lectura"
+    },
+    {
+      "name": "ntc_uses_beta3950",
+      "passed": true,
+      "detail": "ecuación B3950"
+    },
+    {
+      "name": "solar_cold_threshold",
+      "passed": true,
+      "detail": "0        "
+    },
+    {
+      "name": "solar_hot_threshold",
+      "passed": true,
+      "detail": "4500     "
+    },
+    {
+      "name": "stop2_clears_lpr",
+      "passed": true,
+      "detail": "LPR=0 antes de Stop 2"
+    },
+    {
+      "name": "lora_dio_nopull",
+      "passed": true,
+      "detail": "DIO0/DIO1 sin pull"
+    },
+    {
+      "name": "lora_lp_gpio",
+      "passed": true,
+      "detail": "GPIO analógico en Stop 2"
+    },
+    {
+      "name": "RF_minimum_915MHz",
+      "passed": true,
+      "detail": 915000000.0
+    },
+    {
+      "name": "RF_default_915MHz",
+      "passed": true,
+      "detail": 915000000.0
+    },
+    {
+      "name": "frame_v2",
+      "passed": true,
+      "detail": {
+        "version": 2,
+        "flags": [],
+        "node_id": "0x0001",
+        "seq": 7,
+        "temp_c": -12.5,
+        "temp_denoised_c": -12.43,
+        "rmse_c": 0.21,
+        "vdda_v": 3.301,
+        "vbat_v": 3.987,
+        "vsolar_v": 5.12,
+        "tbat_c": -3.5,
+        "tbat_source": "NTC",
+        "solar_off": true,
+        "survival_mode": false,
+        "adc_error": false,
+        "model_slot": 0,
+        "model_name": "madrugada_00h",
+        "last_link_ack_ok": false,
+        "ack_hex": "ac0201000700"
+      }
+    },
+    {
+      "name": "frame_latent",
+      "passed": true,
+      "detail": "36 bytes"
+    },
+    {
+      "name": "frame_reject_short",
+      "passed": true,
+      "detail": 19
+    },
+    {
+      "name": "frame_reject_wrong_version",
+      "passed": true,
+      "detail": 20
+    },
+    {
+      "name": "frame_reject_missing_latent",
+      "passed": true,
+      "detail": 20
+    },
+    {
+      "name": "frame_sentinels",
+      "passed": true,
+      "detail": {
+        "version": 2,
+        "flags": [
+          "SENSOR_ERR"
+        ],
+        "node_id": "0x0001",
+        "seq": 8,
+        "temp_c": null,
+        "temp_denoised_c": null,
+        "rmse_c": null,
+        "vdda_v": 0.0,
+        "vbat_v": 0.0,
+        "vsolar_v": 0.0,
+        "tbat_c": null,
+        "tbat_source": "NINGUNA",
+        "solar_off": false,
+        "survival_mode": false,
+        "adc_error": true,
+        "model_slot": 0,
+        "model_name": "madrugada_00h",
+        "last_link_ack_ok": false,
+        "ack_hex": "ac0201000800"
+      }
+    },
+    {
+      "name": "frame_reject_trailing_bytes",
+      "passed": true,
+      "detail": "21 bytes sin flag LATENT"
+    },
+    {
+      "name": "num_models_4",
+      "passed": true,
+      "detail": 4
+    },
+    {
+      "name": "model_m0_l0_w",
+      "passed": true,
+      "detail": "24 valores"
+    },
+    {
+      "name": "model_m0_l0_b",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m0_l0_mult",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m0_l0_shift",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m0_l1_w",
+      "passed": true,
+      "detail": "48 valores"
+    },
+    {
+      "name": "model_m0_l1_b",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m0_l1_mult",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m0_l1_shift",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m0_l2_w",
+      "passed": true,
+      "detail": "48 valores"
+    },
+    {
+      "name": "model_m0_l2_b",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m0_l2_mult",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m0_l2_shift",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m0_l3_w",
+      "passed": true,
+      "detail": "24 valores"
+    },
+    {
+      "name": "model_m0_l3_b",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "model_m0_l3_mult",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "model_m0_l3_shift",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "numpy_m0_test_x_q",
+      "passed": true,
+      "detail": "madrugada_00h"
+    },
+    {
+      "name": "numpy_m0_test_y_q",
+      "passed": true,
+      "detail": "madrugada_00h"
+    },
+    {
+      "name": "numpy_m0_test_latent_q",
+      "passed": true,
+      "detail": "madrugada_00h"
+    },
+    {
+      "name": "numpy_m0_threshold",
+      "passed": true,
+      "detail": 0.9187874173324055
+    },
+    {
+      "name": "model_m1_l0_w",
+      "passed": true,
+      "detail": "24 valores"
+    },
+    {
+      "name": "model_m1_l0_b",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m1_l0_mult",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m1_l0_shift",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m1_l1_w",
+      "passed": true,
+      "detail": "48 valores"
+    },
+    {
+      "name": "model_m1_l1_b",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m1_l1_mult",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m1_l1_shift",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m1_l2_w",
+      "passed": true,
+      "detail": "48 valores"
+    },
+    {
+      "name": "model_m1_l2_b",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m1_l2_mult",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m1_l2_shift",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m1_l3_w",
+      "passed": true,
+      "detail": "24 valores"
+    },
+    {
+      "name": "model_m1_l3_b",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "model_m1_l3_mult",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "model_m1_l3_shift",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "numpy_m1_test_x_q",
+      "passed": true,
+      "detail": "amanecer_06h"
+    },
+    {
+      "name": "numpy_m1_test_y_q",
+      "passed": true,
+      "detail": "amanecer_06h"
+    },
+    {
+      "name": "numpy_m1_test_latent_q",
+      "passed": true,
+      "detail": "amanecer_06h"
+    },
+    {
+      "name": "numpy_m1_threshold",
+      "passed": true,
+      "detail": 1.2543527595905422
+    },
+    {
+      "name": "model_m2_l0_w",
+      "passed": true,
+      "detail": "24 valores"
+    },
+    {
+      "name": "model_m2_l0_b",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m2_l0_mult",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m2_l0_shift",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m2_l1_w",
+      "passed": true,
+      "detail": "48 valores"
+    },
+    {
+      "name": "model_m2_l1_b",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m2_l1_mult",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m2_l1_shift",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m2_l2_w",
+      "passed": true,
+      "detail": "48 valores"
+    },
+    {
+      "name": "model_m2_l2_b",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m2_l2_mult",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m2_l2_shift",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m2_l3_w",
+      "passed": true,
+      "detail": "24 valores"
+    },
+    {
+      "name": "model_m2_l3_b",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "model_m2_l3_mult",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "model_m2_l3_shift",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "numpy_m2_test_x_q",
+      "passed": true,
+      "detail": "mediodia_12h"
+    },
+    {
+      "name": "numpy_m2_test_y_q",
+      "passed": true,
+      "detail": "mediodia_12h"
+    },
+    {
+      "name": "numpy_m2_test_latent_q",
+      "passed": true,
+      "detail": "mediodia_12h"
+    },
+    {
+      "name": "numpy_m2_threshold",
+      "passed": true,
+      "detail": 1.7651700731039939
+    },
+    {
+      "name": "model_m3_l0_w",
+      "passed": true,
+      "detail": "24 valores"
+    },
+    {
+      "name": "model_m3_l0_b",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m3_l0_mult",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m3_l0_shift",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m3_l1_w",
+      "passed": true,
+      "detail": "48 valores"
+    },
+    {
+      "name": "model_m3_l1_b",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m3_l1_mult",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m3_l1_shift",
+      "passed": true,
+      "detail": "2 valores"
+    },
+    {
+      "name": "model_m3_l2_w",
+      "passed": true,
+      "detail": "48 valores"
+    },
+    {
+      "name": "model_m3_l2_b",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m3_l2_mult",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m3_l2_shift",
+      "passed": true,
+      "detail": "8 valores"
+    },
+    {
+      "name": "model_m3_l3_w",
+      "passed": true,
+      "detail": "24 valores"
+    },
+    {
+      "name": "model_m3_l3_b",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "model_m3_l3_mult",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "model_m3_l3_shift",
+      "passed": true,
+      "detail": "1 valores"
+    },
+    {
+      "name": "numpy_m3_test_x_q",
+      "passed": true,
+      "detail": "atardecer_18h"
+    },
+    {
+      "name": "numpy_m3_test_y_q",
+      "passed": true,
+      "detail": "atardecer_18h"
+    },
+    {
+      "name": "numpy_m3_test_latent_q",
+      "passed": true,
+      "detail": "atardecer_18h"
+    },
+    {
+      "name": "numpy_m3_threshold",
+      "passed": true,
+      "detail": 1.1591563589626066
+    },
+    {
+      "name": "compile_RF_902000000",
+      "passed": true,
+      "detail": {
+        "accepted": false,
+        "expected_accepted": false
+      }
+    },
+    {
+      "name": "compile_RF_915000000",
+      "passed": true,
+      "detail": {
+        "accepted": true,
+        "expected_accepted": true
+      }
+    },
+    {
+      "name": "compile_RF_928000000",
+      "passed": true,
+      "detail": {
+        "accepted": true,
+        "expected_accepted": true
+      }
+    },
+    {
+      "name": "compile_RF_930000000",
+      "passed": true,
+      "detail": {
+        "accepted": false,
+        "expected_accepted": false
+      }
+    },
+    {
+      "name": "placeholder_compiles",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "diagnostics": {
+    "models_validation": [
+      {
+        "slot": 0,
+        "name": "madrugada_00h",
+        "windows": 407,
+        "median_rmse_c": 0.6967305616706467,
+        "threshold_c": 0.9187874173324055
+      },
+      {
+        "slot": 1,
+        "name": "amanecer_06h",
+        "windows": 407,
+        "median_rmse_c": 0.7978781570668506,
+        "threshold_c": 1.2543527595905422
+      },
+      {
+        "slot": 2,
+        "name": "mediodia_12h",
+        "windows": 408,
+        "median_rmse_c": 0.9350597721375361,
+        "threshold_c": 1.7651700731039939
+      },
+      {
+        "slot": 3,
+        "name": "atardecer_18h",
+        "windows": 408,
+        "median_rmse_c": 0.8060085035751732,
+        "threshold_c": 1.1591563589626066
+      }
+    ]
+  },
+  "source_sha256": {
+    "cmake/gcc-arm-none-eabi.cmake": "0d008dd35e011bccb947c51da53788d3bfaaed4e2380ef2776f59e3f73ad2e07",
+    "CMakeLists.txt": "80d96902d57b2f5b8e3d1edc365f7932c87c1e2c6a56410e331d6f4425212077",
+    "CMakePresets.json": "03df04f04a18cdcdce4d51c336adfdd3f6d107233ab26c1632b240a89613cfb3",
+    "Core/Inc/adc_monitor.h": "d8a2f6c790665aa13f9572ec28ec35ef7fa95abb101ba5b526a3b621048ac180",
+    "Core/Inc/autoencoder_model.h": "826a6d05db7707ebe6efe4f215c512b243ab1272067dbddcb30299b5b10520ed",
+    "Core/Inc/ds18b20.h": "7d04c67a03b0d9b69dd020aa328135f37d592d137a95a3d1b22ba9f7f9f09b5f",
+    "Core/Inc/lora_sx1276.h": "8e8b8ee6d7d4f9fa7c250180cd5febae460f093ea048c1ca31a0f9b7f23a5607",
+    "Core/Inc/main.h": "26353a7bdcfa3290958b988ddefff9e271e02a950fc7f5bb834c1bb4a971aa10",
+    "Core/Inc/pinout_config.h": "0443a1e8280c172157064e35f8a183244a23bae9741c8e48979c7e4dcf6368dd",
+    "Core/Inc/power_manager.h": "c6d20169e720b18a6cb918d4a1d3770b8355e30099734e1c3dc402b7b396df59",
+    "Core/Inc/stm32l4xx_hal_conf.h": "0d63d26d4ac72210f94b3b2833f4073066332d6cc93e0fe790e3dd37e43e5887",
+    "Core/Inc/system_clock.h": "a723cdcc96e1b5055a0ee8bebcb20b837cd7d7457e5f1ab3238a14777465b40d",
+    "Core/Inc/tinyml_autoencoder.h": "4e61e1eb76bba26f4aeae533f142b2c336328cb797a7c1e57ff179c27eef7e9c",
+    "Core/Src/adc_monitor.c": "b26b33dcd80dec7db2aa7f7420e5d4e5fe49625a23d3c338ba673fcf6888c5c6",
+    "Core/Src/ds18b20.c": "d3b0ebed501275c060779e8f1857620331490dda5dc7faacedfe28f9e46b23af",
+    "Core/Src/lora_sx1276.c": "2158f25a7896f4c7837e44c228fc7176d7808b0cc785c03ecd9cfdfef43c02dc",
+    "Core/Src/main.c": "35c72310accb8e21780e425424b8ab68dfc1e22a66014a0ce8aa5fec5ee22d89",
+    "Core/Src/power_manager.c": "8e6aab87061bf58de96c4133905e9421bea4b6874d6a7a8118b18e40851abb0b",
+    "Core/Src/stm32l4xx_it.c": "270a55e9f7a1c28a2443e673a07e68dbb7472bde9ac7e7316af4a115d19c9444",
+    "Core/Src/syscalls.c": "ef632efa44cce026558a428a0fcb8462b94800e822f2f960d231216f5f0d022b",
+    "Core/Src/system_clock.c": "d6c8aca1a99b5ddd071ce088f97292d34688c89d570781acef60d43817af20e5",
+    "Core/Src/system_stm32l4xx.c": "0fbabaf372f47a82cbf3f807085e31553af144ca2f0be13053bb4809d06df091",
+    "Core/Src/tinyml_autoencoder.c": "478392dd30a77b299a3a3ccbb5a2ccb5dc6d2fcdd2010c645f17dc7276e56768",
+    "Core/Startup/startup_stm32l432xx.s": "0c0c96d51bea99abbdde09073218236f244c040b3d40e831fe89a59af75cf409",
+    "ml_pipeline/fetch_lapaz_data.py": "6ee597ea30eacd76ff48129bead8224d13901a5cef70070f32a52e4a5bc0cc76",
+    "ml_pipeline/quantize_tflite.py": "9386dc8f6cdaebde458e604d3b72e3df25a82a472b1280d5f7fa6386b1ddb98f",
+    "ml_pipeline/tflite_to_c_array.py": "af2c1237c51c1dd7a0fb69cb5cf671f6cd91427e2ea148f3ffeefe4268339a22",
+    "ml_pipeline/train_autoencoder.py": "5cd93118fa448b8b74c655a22cca01d1b9e714bb157c0de95ce38d251e756da2",
+    "scripts/build.ps1": "e810f3ead2fab21451ba6992c7ccc024f15899b5d91b874598928c0cc511456a",
+    "scripts/flash.ps1": "753fb6384d11774ce7b38bb90706d10e9991b91dc44cbf8dcc8cb99078c5b4c1",
+    "scripts/ml_pipeline.ps1": "7fabdeb759fb888792d4eb5feff2d8e8a75e1e1a5ca29d2ff4f3220f58e692d8",
+    "scripts/stm32_env.ps1": "2bc62ecd0c94a19ef531b72a5f00e00e7d574635e989af59c1ca14de40f9a89a",
+    "STM32L432KCUX_FLASH.ld": "93f74649cb35dee6474da7b6856108a3e2a17a006a6d1d07a190334934c5c3a6",
+    "tools/audit_rev_i.py": "1f2c34d286b74521983816797c4ee21a1d4c9f28c1129d21a7cb1058fe408b03",
+    "tools/gateway_decoder.py": "d56fa443b4ae3033fa808584cbc220007129f0356f64a68c464b6276791706a7"
+  }
+}

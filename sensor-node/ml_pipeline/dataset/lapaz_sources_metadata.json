@@ -1,0 +1,103 @@
+{
+  "generated_utc": "2026-11-29T22:57:24.589830+00:00",
+  "location": "Glaciar Charquini / Cordillera Real, La Paz, Bolivia",
+  "coordinates": {
+    "lat": -16.29,
+    "lon": -68.12,
+    "target_elevation_m": 5150.0
+  },
+  "sampling_schedule": {
+    "samples_per_24h": 4,
+    "period_hours": 6,
+    "period_seconds": 21600,
+    "hours_bot_utc_minus_4": [
+      0,
+      6,
+      12,
+      18
+    ]
+  },
+  "primary_dataset": {
+    "file": "glacier_temperature.csv",
+    "sha256": "f12c7b35f04e970ab63d2ae115c2ce82613600814f37c76dbb361395a7f53f27",
+    "samples": 8768,
+    "slots": {
+      "0": {
+        "name": "madrugada_00h",
+        "hour_bot": 0,
+        "samples": 2192,
+        "mean_c": -3.267974452554745,
+        "std_c": 2.0156698872181025,
+        "min_c": -11.9,
+        "max_c": 2.5
+      },
+      "1": {
+        "name": "amanecer_06h",
+        "hour_bot": 6,
+        "samples": 2192,
+        "mean_c": -5.127554744525548,
+        "std_c": 2.187357471209736,
+        "min_c": -13.3,
+        "max_c": 1.4
+      },
+      "2": {
+        "name": "mediodia_12h",
+        "hour_bot": 12,
+        "samples": 2192,
+        "mean_c": 2.4579379562043795,
+        "std_c": 2.01919640999482,
+        "min_c": -4.3,
+        "max_c": 7.7
+      },
+      "3": {
+        "name": "atardecer_18h",
+        "hour_bot": 18,
+        "samples": 2192,
+        "mean_c": 0.40319343065693436,
+        "std_c": 1.73876970699729,
+        "min_c": -5.4,
+        "max_c": 6.3
+      }
+    }
+  },
+  "sources": {
+    "era5_land_charquini": {
+      "file": "lapaz_charquini_era5_hourly.csv",
+      "sha256": "c24d4ead38d4319628065bf68e0bebb0115479b793b4d6a893ece74cdefecb3f",
+      "samples": 52608,
+      "api_elevation_m": 5150.0,
+      "lapse_delta_m": 0.0,
+      "lapse_offset_c": -0.0,
+      "min_c": -13.8,
+      "max_c": 8.3,
+      "mean_c": -1.1533740115571776,
+      "std_c": 3.4169908562100573,
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.2900&longitude=-68.1200&start_date=2020-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Csurface_pressure%2Cshortwave_radiation&timezone=America%2FLa_Paz&elevation=5150"
+    },
+    "era5_land_lapaz_elalto": {
+      "file": "lapaz_elalto_era5_hourly.csv",
+      "sha256": "c7eb603c6d2a57b6ec3e5218b3ee7f0cdc8fc8e494a56a0c148f83fc298cb9c7",
+      "samples": 52608,
+      "api_elevation_m": 4055.0,
+      "lapse_delta_m": 0.0,
+      "lapse_offset_c": -0.0,
+      "min_c": -4.6,
+      "max_c": 21.1,
+      "mean_c": 7.503290374087591,
+      "std_c": 4.415312924698834,
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.5100&longitude=-68.1800&start_date=2020-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Csurface_pressure%2Cshortwave_radiation&timezone=America%2FLa_Paz"
+    },
+    "nasa_power_charquini": {
+      "file": "lapaz_charquini_nasa_power_hourly.csv",
+      "sha256": "937de30b5d1bc9fa1ede64714ec794afebca43322cb07821b183a8eb7ebc8d3b",
+      "samples": 43848,
+      "grid_elevation_m": 3873.04,
+      "min_c": -6.27,
+      "max_c": 22.96,
+      "mean_c": 8.218007890895821,
+      "std_c": 4.981674162878387,
+      "source_url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M&community=RE&longitude=-68.1200&latitude=-16.2900&start=20200101&end=20241231&format=JSON&time-standard=LST"
+    },
+    "pearson_r_era5_vs_nasa": 0.7953963834856285
+  }
+}
